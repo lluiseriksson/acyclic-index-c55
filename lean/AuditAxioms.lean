@@ -1,0 +1,34 @@
+import AcyclicIndexC55
+
+#print axioms AcyclicIndexC55.generating_function_domination
+#print axioms AcyclicIndexC55.orbit_stabilizer_all_trees
+#print axioms AcyclicIndexC55.caterpillar4_plane_multiplicity
+#print axioms AcyclicIndexC55.caterpillar4_beats_kls_exponentially
+#print axioms AcyclicIndexC55.collapse_4ary_n1
+#print axioms AcyclicIndexC55.collapse_4ary_n2
+#print axioms AcyclicIndexC55.collapse_4ary_n3
+#print axioms AcyclicIndexC55.collapse_4ary_n4
+#print axioms AcyclicIndexC55.heawood_3_regular
+#print axioms AcyclicIndexC55.heawood_edge_count
+#print axioms AcyclicIndexC55.heawood_no_triangles
+#print axioms AcyclicIndexC55.heawood_no_four_cycles
+#print axioms AcyclicIndexC55.heawood_caterpillar_F2_eight_triples
+#print axioms AcyclicIndexC55.heawood_four_isolated_child_cycles
+#print axioms AcyclicIndexC55.heawood_every_cherry_admissible
+#print axioms AcyclicIndexC55.cert_general_3568161
+#print axioms AcyclicIndexC55.cert_general_beats_flm2020
+#print axioms AcyclicIndexC55.cert_girth_7_3259984
+#print axioms AcyclicIndexC55.cert_girth_9_3085078
+#print axioms AcyclicIndexC55.cert_girth_11_2970913
+#print axioms AcyclicIndexC55.cert_girth_11_below_three
+#print axioms AcyclicIndexC55.cert_girth_13_2889639
+#print axioms AcyclicIndexC55.cert_girth_15_2828302
+#print axioms AcyclicIndexC55.cert_girth_19_2740848
+#print axioms AcyclicIndexC55.cert_girth_29_2617657
+#print axioms AcyclicIndexC55.cert_girth_49_2506234
+#print axioms AcyclicIndexC55.cert_prob_disproof_exp_margin
+#print axioms AcyclicIndexC55.cert_prob_disproof_R3_exceeds_two_half
+#print axioms AcyclicIndexC55.cert_finite_gamma_4
+#print axioms AcyclicIndexC55.cert_finite_gamma_5
+#print axioms AcyclicIndexC55.cert_finite_gamma_10
+#print axioms AcyclicIndexC55.cert_finite_gamma_20

@@ -1,0 +1,40 @@
+name: Verify Exact-Q & Lean 4.36.0
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install pytest and run AST-audited zero-float verification
+        run: |
+          pip install pytest
+          python3 verify_zero_float.py
+          pytest -q test_acyclic_c55.py
+
+      - name: Install elan & Lean 4.36.0
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+
+      - name: Build Lean 4.36.0 library and audit axioms
+        working-directory: lean
+        run: |
+          lake build
+          lake env lean AuditAxioms.lean > axioms.txt
+          cat axioms.txt
+          if grep -E "sorryAx|Lean\.ofReduceBool|native_decide" axioms.txt; then
+            echo "FORBIDDEN AXIOM DETECTED"
+            exit 1
+          fi
